@@ -1,0 +1,74 @@
+{
+  "Metadata": {
+    "title": "Lucas Gola — Backend Developer",
+    "description": "Portfolio of Lucas Gola, a backend developer specializing in integrations, automation, and data (Node.js, Python)."
+  },
+  "Nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "career": "Career",
+    "about": "About",
+    "contact": "Contact",
+    "brand": "Lucas Gola"
+  },
+  "Theme": {
+    "toggle": "Toggle light/dark theme"
+  },
+  "Language": {
+    "toggle": "Select language"
+  },
+  "Footer": {
+    "contactTitle": "Contact",
+    "socialTitle": "Social",
+    "linksTitle": "Navigation",
+    "rights": "All rights reserved.",
+    "todo": "Section still being finalized — contact details coming soon."
+  },
+  "Home": {
+    "heroRole": "Backend Developer",
+    "heroTagline": "Integrations, automation and data — from process mapping to production system.",
+    "heroSubtitle": "Backend in Node.js and Python, with experience across databases, data processing and analysis. Enough frontend (React) to not depend on anyone else for it.",
+    "downloadCV": "Download résumé",
+    "viewAllProjects": "View all projects",
+    "projectsSectionTitle": "Featured projects",
+    "projectsSectionSubtitle": "Two projects that solved real operational problems, built solo from scope to production.",
+    "project1": {
+      "title": "Automating a Mandatory Workplace Survey (NR1)",
+      "stack": "Node.js · Express · React · MySQL · Docker",
+      "employer": "Guima Conseco",
+      "body": "NR1 is a mandatory Brazilian workplace safety regulation covering psychosocial risk management. Rolling out its required survey had to reach tens of thousands of employees across hundreds of business units. The team responsible could previously process only a few dozen units per month by hand, just over 100 at most. I designed and built the entire system solo — from mapping the business process and rules to the architecture and code — automating survey distribution, aggregating and processing data across hundreds of units, and auto-generating per-unit result reports.",
+      "result": "The process became ~99.99% automated (the only manual step left is in-person administration by team leaders in some cases, by the company's own process design); report generation became near-instant once data was collected."
+    },
+    "project2": {
+      "title": "Automated Onboarding Document Integration",
+      "stack": "Python · GCP (Cloud Scheduler, BigQuery)",
+      "employer": "Guima Conseco",
+      "body": "HR was manually downloading and uploading around 12,000 documents a month between a digital pre-onboarding platform and the company's document store. I designed and built, solo, an integration that finds newly onboarded employees and automatically collects and delivers their documents, running as 3 independent Python jobs on GCP (each with an isolated responsibility, avoiding timeouts), storing data in BigQuery and orchestrated via Cloud Scheduler.",
+      "result": "A current error margin of 0.00334% (~99.997% success), thanks to the rule engine and automatic retry logic I built, eliminating nearly all of HR's manual work."
+    }
+  },
+  "Projects": {
+    "title": "Projects",
+    "description": "The two featured case studies are on the home page. Here's everything else I've built, pulled straight from GitHub.",
+    "filtersTitle": "Filter by language",
+    "clearFilters": "Clear filters",
+    "noResults": "No repositories match these filters.",
+    "viewCode": "View code",
+    "liveDemo": "Live demo",
+    "noDescription": "No description available.",
+    "errorTitle": "Couldn't load repositories right now.",
+    "errorTokenHint": "Tip: configuring a GitHub token raises the API's rate limit."
+  },
+  "Career": {
+    "title": "Career",
+    "todo": "Content in progress — work experience and education coming soon."
+  },
+  "About": {
+    "title": "About",
+    "todo": "Content in progress."
+  },
+  "Contact": {
+    "title": "Contact",
+    "todo": "Content in progress — contact form coming soon."
+  }
+}

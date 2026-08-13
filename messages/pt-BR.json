@@ -1,0 +1,74 @@
+{
+  "Metadata": {
+    "title": "Lucas Gola — Desenvolvedor Backend",
+    "description": "Portfólio de Lucas Gola, desenvolvedor backend especializado em integrações, automações e dados (Node.js, Python)."
+  },
+  "Nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "career": "Trajetória",
+    "about": "Sobre",
+    "contact": "Contato",
+    "brand": "Lucas Gola"
+  },
+  "Theme": {
+    "toggle": "Alternar tema claro/escuro"
+  },
+  "Language": {
+    "toggle": "Selecionar idioma"
+  },
+  "Footer": {
+    "contactTitle": "Contato",
+    "socialTitle": "Redes",
+    "linksTitle": "Navegação",
+    "rights": "Todos os direitos reservados.",
+    "todo": "Seção em finalização — dados de contato entram em breve."
+  },
+  "Home": {
+    "heroRole": "Desenvolvedor Backend",
+    "heroTagline": "Integrações, automações e dados — do mapeamento do processo ao sistema em produção.",
+    "heroSubtitle": "Backend em Node.js e Python, com experiência em bancos de dados, tratamento e análise de dados. Frontend o suficiente para não depender de ninguém (React).",
+    "downloadCV": "Baixar currículo",
+    "viewAllProjects": "Ver todos os projetos",
+    "projectsSectionTitle": "Projetos de destaque",
+    "projectsSectionSubtitle": "Dois projetos que resolveram problemas reais de operação, do zero ao ar, sozinho.",
+    "project1": {
+      "title": "Automação da Pesquisa Obrigatória NR1",
+      "stack": "Node.js · Express · React · MySQL · Docker",
+      "employer": "Guima Conseco",
+      "body": "A aplicação da pesquisa obrigatória da NR1 (norma de gestão de riscos psicossociais) precisava alcançar dezenas de milhares de colaboradores distribuídos em centenas de unidades. Antes, a equipe responsável conseguia tratar manualmente algumas dezenas de unidades por mês, no máximo pouco mais de 100. Projetei e desenvolvi sozinho — do mapeamento de processos e regras de negócio até a arquitetura e o código — um sistema que automatiza a distribuição das pesquisas, agrupa e trata os dados de centenas de unidades, e gera automaticamente os relatórios de resultado por unidade.",
+      "result": "~99,99% do processo automatizado (a única etapa manual remanescente é a aplicação presencial feita por líderes em parte dos casos, por definição de processo da empresa); geração do relatório praticamente instantânea assim que os dados eram coletados."
+    },
+    "project2": {
+      "title": "Integração Automatizada de Documentos de Admissão",
+      "stack": "Python · GCP (Cloud Scheduler, BigQuery)",
+      "employer": "Guima Conseco",
+      "body": "A equipe de RH baixava e enviava manualmente cerca de 12 mil documentos por mês entre a plataforma de pré-admissão digital e o banco de documentos da empresa. Projetei e desenvolvi sozinho uma integração que localiza colaboradores recém-admitidos e coleta e envia seus documentos de forma totalmente automática, rodando em 3 jobs Python independentes no GCP (cada um com responsabilidade isolada, evitando timeout), com armazenamento no BigQuery orquestrado via Cloud Scheduler.",
+      "result": "Margem de erro atual de 0,00334% (~99,997% de acerto), graças à estrutura de regras e ao retry automático desenvolvidos, eliminando praticamente todo o trabalho manual da equipe de RH."
+    }
+  },
+  "Projects": {
+    "title": "Projetos",
+    "description": "Os dois cases de destaque estão na página inicial. Aqui está o restante do que já construí, direto do GitHub.",
+    "filtersTitle": "Filtrar por linguagem",
+    "clearFilters": "Limpar filtros",
+    "noResults": "Nenhum repositório encontrado com esses filtros.",
+    "viewCode": "Ver código",
+    "liveDemo": "Demo",
+    "noDescription": "Sem descrição.",
+    "errorTitle": "Não foi possível carregar os repositórios agora.",
+    "errorTokenHint": "Dica: configurar um token do GitHub aumenta o limite de requisições da API."
+  },
+  "Career": {
+    "title": "Trajetória",
+    "todo": "Conteúdo em construção — experiência profissional e formação chegam em breve."
+  },
+  "About": {
+    "title": "Sobre",
+    "todo": "Conteúdo em construção."
+  },
+  "Contact": {
+    "title": "Contato",
+    "todo": "Conteúdo em construção — formulário de contato chega em breve."
+  }
+}

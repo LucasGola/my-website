@@ -1,0 +1,74 @@
+{
+  "Metadata": {
+    "title": "Lucas Gola — Développeur Backend",
+    "description": "Portfolio de Lucas Gola, développeur backend spécialisé en intégrations, automatisation et données (Node.js, Python)."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "career": "Parcours",
+    "about": "À propos",
+    "contact": "Contact",
+    "brand": "Lucas Gola"
+  },
+  "Theme": {
+    "toggle": "Basculer le thème clair/sombre"
+  },
+  "Language": {
+    "toggle": "Choisir la langue"
+  },
+  "Footer": {
+    "contactTitle": "Contact",
+    "socialTitle": "Réseaux",
+    "linksTitle": "Navigation",
+    "rights": "Tous droits réservés.",
+    "todo": "Section en finalisation — les coordonnées de contact arrivent bientôt."
+  },
+  "Home": {
+    "heroRole": "Développeur Backend",
+    "heroTagline": "Intégrations, automatisation et données — du cadrage du processus au système en production.",
+    "heroSubtitle": "Backend en Node.js et Python, avec de l'expérience en bases de données, traitement et analyse de données. Assez de frontend (React) pour ne dépendre de personne d'autre.",
+    "downloadCV": "Télécharger le CV",
+    "viewAllProjects": "Voir tous les projets",
+    "projectsSectionTitle": "Projets phares",
+    "projectsSectionSubtitle": "Deux projets qui ont résolu de vrais problèmes opérationnels, conçus et développés seul, du cadrage à la mise en production.",
+    "project1": {
+      "title": "Automatisation d'une enquête obligatoire (NR1)",
+      "stack": "Node.js · Express · React · MySQL · Docker",
+      "employer": "Guima Conseco",
+      "body": "La NR1 est une réglementation brésilienne obligatoire sur la sécurité au travail, portant sur la gestion des risques psychosociaux. Le déploiement de son enquête obligatoire devait atteindre des dizaines de milliers d'employés répartis sur des centaines d'unités. L'équipe responsable ne pouvait auparavant traiter manuellement qu'une poignée d'unités par mois, un peu plus de 100 au maximum. J'ai conçu et développé seul l'ensemble du système — du cadrage des processus métier et des règles jusqu'à l'architecture et au code — automatisant la distribution des enquêtes, l'agrégation et le traitement des données de centaines d'unités, et la génération automatique des rapports de résultats par unité.",
+      "result": "Le processus est devenu automatisé à ~99,99 % (la seule étape manuelle restante est l'administration en personne par les chefs d'équipe dans certains cas, par choix de processus de l'entreprise) ; la génération du rapport est devenue quasi instantanée dès la collecte des données."
+    },
+    "project2": {
+      "title": "Intégration automatisée des documents d'embauche",
+      "stack": "Python · GCP (Cloud Scheduler, BigQuery)",
+      "employer": "Guima Conseco",
+      "body": "Les RH téléchargeaient et envoyaient manuellement environ 12 000 documents par mois entre une plateforme de pré-embauche numérique et le système documentaire de l'entreprise. J'ai conçu et développé seul une intégration qui identifie les nouveaux employés et collecte et transmet automatiquement leurs documents, exécutée en 3 jobs Python indépendants sur GCP (chacun avec une responsabilité isolée, évitant les timeouts), avec stockage dans BigQuery et orchestration via Cloud Scheduler.",
+      "result": "Une marge d'erreur actuelle de 0,00334 % (~99,997 % de réussite), grâce au moteur de règles et à la logique de nouvelle tentative automatique que j'ai développés, éliminant presque tout le travail manuel des RH."
+    }
+  },
+  "Projects": {
+    "title": "Projets",
+    "description": "Les deux projets phares sont sur la page d'accueil. Voici le reste de ce que j'ai construit, directement depuis GitHub.",
+    "filtersTitle": "Filtrer par langage",
+    "clearFilters": "Effacer les filtres",
+    "noResults": "Aucun dépôt ne correspond à ces filtres.",
+    "viewCode": "Voir le code",
+    "liveDemo": "Démo",
+    "noDescription": "Aucune description disponible.",
+    "errorTitle": "Impossible de charger les dépôts pour le moment.",
+    "errorTokenHint": "Astuce : configurer un token GitHub augmente la limite de requêtes de l'API."
+  },
+  "Career": {
+    "title": "Parcours",
+    "todo": "Contenu en cours de rédaction — expérience professionnelle et formation à venir."
+  },
+  "About": {
+    "title": "À propos",
+    "todo": "Contenu en cours de rédaction."
+  },
+  "Contact": {
+    "title": "Contact",
+    "todo": "Contenu en cours de rédaction — formulaire de contact à venir."
+  }
+}
