@@ -61,20 +61,18 @@ export function ProjectsFilterGrid({ repositories }: { repositories: Repository[
   return (
     <>
       <motion.div variants={containerVariants} initial='hidden' animate='visible' className='mb-8'>
-        <div className='group relative p-6 rounded-2xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm shadow-lg'>
-          <h3 className='text-lg font-semibold text-gray-900 dark:text-white mb-4'>
-            {t('filtersTitle')}
-          </h3>
+        <div className='p-6 rounded-2xl bg-surface border border-surface-border'>
+          <h3 className='text-lg font-semibold text-ink mb-4'>{t('filtersTitle')}</h3>
           <div className='flex flex-wrap gap-2'>
             {availableLanguages.map((language) => (
               <motion.button
                 key={language}
                 variants={itemVariants}
                 onClick={() => toggleLanguage(language)}
-                className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 transform hover:-translate-y-1 ${
+                className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                   selectedLanguages.includes(language)
-                    ? `${LANGUAGE_COLORS[language] ?? DEFAULT_COLOR} ring-2 ring-offset-2 ring-blue-500 dark:ring-offset-gray-900 shadow-md`
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-300 dark:hover:bg-gray-600'
+                    ? `${LANGUAGE_COLORS[language] ?? DEFAULT_COLOR} ring-2 ring-accent shadow-md`
+                    : 'bg-canvas text-ink-muted border border-surface-border hover:text-ink'
                 }`}
               >
                 {language}
@@ -85,7 +83,7 @@ export function ProjectsFilterGrid({ repositories }: { repositories: Repository[
           {selectedLanguages.length > 0 && (
             <button
               onClick={() => setSelectedLanguages([])}
-              className='mt-4 text-sm text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors'
+              className='mt-4 text-sm text-accent hover:opacity-80 transition-opacity'
             >
               {t('clearFilters')}
             </button>
@@ -103,69 +101,67 @@ export function ProjectsFilterGrid({ repositories }: { repositories: Repository[
           <motion.div
             key={repo.id}
             variants={itemVariants}
-            className='group relative p-6 rounded-2xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2'
+            className='p-6 rounded-2xl bg-surface border border-surface-border'
           >
-            <div className='relative'>
-              <h3 className='text-xl font-bold text-gray-900 dark:text-white mb-2'>
-                {repo.name.replace(/-/g, ' ').replace(/_/g, ' ')}
-              </h3>
-              <p className='text-gray-600 dark:text-gray-300 mb-4 h-20 overflow-y-auto'>
-                {repo.description || t('noDescription')}
-              </p>
+            <h3 className='text-xl font-bold text-ink mb-2'>
+              {repo.name.replace(/-/g, ' ').replace(/_/g, ' ')}
+            </h3>
+            <p className='text-ink-muted mb-4 h-20 overflow-y-auto'>
+              {repo.description || t('noDescription')}
+            </p>
 
-              {Object.keys(repo.languages).length > 0 && (
-                <div className='mb-4 flex flex-wrap gap-2'>
-                  {Object.keys(repo.languages).map((language) => (
-                    <span
-                      key={language}
-                      className={`px-3 py-1 rounded-full text-sm font-medium ${LANGUAGE_COLORS[language] ?? DEFAULT_COLOR}`}
-                    >
-                      {language}
-                    </span>
-                  ))}
-                </div>
-              )}
-
-              <div className='flex items-center space-x-4 mb-4'>
-                <div className='flex items-center text-gray-600 dark:text-gray-300'>
-                  <Star className='h-4 w-4 mr-1' />
-                  <span>{repo.stargazers_count}</span>
-                </div>
-                <div className='flex items-center text-gray-600 dark:text-gray-300'>
-                  <GitFork className='h-4 w-4 mr-1' />
-                  <span>{repo.forks_count}</span>
-                </div>
-              </div>
-
-              <div className='flex space-x-4'>
-                {repo.homepage && (
-                  <a
-                    href={repo.homepage}
-                    target='_blank'
-                    rel='noopener noreferrer'
-                    className='flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors'
+            {Object.keys(repo.languages).length > 0 && (
+              <div className='mb-4 flex flex-wrap gap-2'>
+                {Object.keys(repo.languages).map((language) => (
+                  <span
+                    key={language}
+                    className={`px-3 py-1 rounded-full text-sm font-medium ${LANGUAGE_COLORS[language] ?? DEFAULT_COLOR}`}
                   >
-                    <ExternalLink className='h-4 w-4 mr-1' />
-                    {t('liveDemo')}
-                  </a>
-                )}
+                    {language}
+                  </span>
+                ))}
+              </div>
+            )}
+
+            <div className='flex items-center space-x-4 mb-4 text-ink-muted'>
+              <div className='flex items-center'>
+                <Star className='h-4 w-4 mr-1' />
+                <span>{repo.stargazers_count}</span>
+              </div>
+              <div className='flex items-center'>
+                <GitFork className='h-4 w-4 mr-1' />
+                <span>{repo.forks_count}</span>
+              </div>
+            </div>
+
+            <div className='flex space-x-4'>
+              {repo.homepage && (
                 <a
-                  href={repo.html_url}
+                  href={repo.homepage}
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='flex items-center text-gray-600 dark:text-gray-300 hover:text-gray-800 dark:hover:text-white transition-colors'
+                  className='flex items-center text-accent hover:opacity-80 transition-opacity'
                 >
-                  <GithubIcon className='h-4 w-4 mr-1' />
-                  {t('viewCode')}
+                  <ExternalLink className='h-4 w-4 mr-1' />
+                  {t('liveDemo')}
                 </a>
-              </div>
+              )}
+              <a
+                href={repo.html_url}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='flex items-center text-ink-muted hover:text-ink transition-colors'
+              >
+                <GithubIcon className='h-4 w-4 mr-1' />
+                {t('viewCode')}
+              </a>
             </div>
           </motion.div>
         ))}
       </motion.div>
 
       {filteredRepositories.length === 0 && (
-        <p className='text-center py-12 text-gray-600 dark:text-gray-300'>{t('noResults')}</p>
+        <p className='text-center py-12 text-ink-muted'>{t('noResults')}</p>
       )}
     </>
   );

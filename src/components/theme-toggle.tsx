@@ -19,7 +19,7 @@ export function ThemeToggle() {
     <motion.button
       aria-label={t('toggle')}
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
-      className='p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors'
+      className='p-2 rounded-full bg-surface border border-surface-border hover:border-accent transition-colors'
       whileTap={{ scale: 0.95 }}
       whileHover={{ scale: 1.05 }}
     >
@@ -29,9 +29,9 @@ export function ThemeToggle() {
         transition={{ duration: 0.5, ease: 'easeInOut' }}
       >
         {mounted && !isDark ? (
-          <Sun className='w-5 h-5 text-yellow-500' />
+          <Sun className='w-5 h-5 text-ink-muted' />
         ) : (
-          <Moon className='w-5 h-5 text-blue-300' />
+          <Moon className='w-5 h-5 text-ink-muted' />
         )}
       </motion.div>
     </motion.button>

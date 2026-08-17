@@ -25,12 +25,12 @@ export function LanguageSelector() {
         aria-label={t('toggle')}
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
-        className='p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors'
+        className='p-2 rounded-full bg-surface border border-surface-border hover:border-accent transition-colors'
       >
-        <Languages className='h-5 w-5 text-gray-700 dark:text-gray-200' />
+        <Languages className='h-5 w-5 text-ink-muted' />
       </motion.button>
 
-      <div className='absolute right-0 mt-2 w-40 py-2 bg-white dark:bg-gray-800 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50'>
+      <div className='absolute right-0 mt-2 w-40 py-2 bg-surface border border-surface-border rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50'>
         {routing.locales.map((code) => (
           <motion.button
             key={code}
@@ -38,8 +38,8 @@ export function LanguageSelector() {
             onClick={() => router.replace(pathname, { locale: code })}
             className={`w-full text-left px-4 py-2 text-sm transition-colors ${
               locale === code
-                ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20'
-                : 'text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700'
+                ? 'text-accent'
+                : 'text-ink-muted hover:text-ink'
             }`}
           >
             {LANGUAGE_NAMES[code]}

@@ -30,6 +30,11 @@
     "heroSubtitle": "Backend en Node.js y Python, con experiencia en bases de datos, procesamiento y análisis de datos. Frontend suficiente (React) para no depender de nadie más.",
     "downloadCV": "Descargar currículum",
     "viewAllProjects": "Ver todos los proyectos",
+    "metrics": {
+      "m1": { "value": "99,99%", "label": "proceso automatizado" },
+      "m2": { "value": "0,00334%", "label": "margen de error" },
+      "m3": { "value": "12k/mes", "label": "documentos procesados" }
+    },
     "projectsSectionTitle": "Proyectos destacados",
     "projectsSectionSubtitle": "Dos proyectos que resolvieron problemas operativos reales, desarrollados en solitario de principio a fin.",
     "project1": {

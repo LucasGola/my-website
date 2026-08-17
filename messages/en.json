@@ -30,6 +30,11 @@
     "heroSubtitle": "Backend in Node.js and Python, with experience across databases, data processing and analysis. Enough frontend (React) to not depend on anyone else for it.",
     "downloadCV": "Download résumé",
     "viewAllProjects": "View all projects",
+    "metrics": {
+      "m1": { "value": "99.99%", "label": "process automated" },
+      "m2": { "value": "0.00334%", "label": "error margin" },
+      "m3": { "value": "12k/mo", "label": "documents processed" }
+    },
     "projectsSectionTitle": "Featured projects",
     "projectsSectionSubtitle": "Two projects that solved real operational problems, built solo from scope to production.",
     "project1": {

@@ -5,28 +5,69 @@
    class on <html>), so redeclare the variant to match that class. */
 @custom-variant dark (&:where(.dark, .dark *));
 
-:root {
-  --background: #f3f4f6;
-  --foreground: #111827;
+/*
+ * "Engenharia" design system — approved via https://claude.ai/code/artifact/f24fe421-2584-4028-a11a-08223b21041f
+ * Dark-first, one accent color, monospace reserved for tags/metrics/labels only.
+ * @theme turns each token below into a Tailwind utility (bg-canvas, text-ink,
+ * border-surface-border, text-accent, ...); the .dark block overrides the same
+ * custom properties, so those utilities repaint automatically.
+ */
+@theme {
+  --color-canvas: #f7f7f4;
+  --color-surface: #ffffff;
+  --color-surface-border: #e2e1da;
+  --color-ink: #1c1e1b;
+  --color-ink-muted: #6b6d66;
+  --color-accent: #1f8f7c;
+  --font-mono: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas,
+    'Fira Code', monospace;
 }
 
 .dark {
-  --background: #111827;
-  --foreground: #f9fafb;
+  --color-canvas: #0c0f14;
+  --color-surface: #151922;
+  --color-surface-border: #262c38;
+  --color-ink: #e7eaf0;
+  --color-ink-muted: #8991a3;
+  --color-accent: #45d6c4;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-canvas);
+  color: var(--color-ink);
 }
 
-/* Decorative grid used behind hero/section backgrounds */
-.bg-grid-pattern {
-  background-size: 30px 30px;
-  background-image: linear-gradient(
-      to right,
-      rgba(128, 128, 128, 0.2) 1px,
-      transparent 1px
-    ),
-    linear-gradient(to bottom, rgba(128, 128, 128, 0.2) 1px, transparent 1px);
+/* Blinking cursor accent — used sparingly (e.g. after the hero name), not as
+   a full terminal theme. Respects reduced-motion. */
+.cursor-blink {
+  display: inline-block;
+  width: 0.5em;
+  background: var(--color-accent);
+  animation: cursor-blink 1.1s steps(1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cursor-blink {
+    animation: none;
+  }
+}
+@keyframes cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Bracket-wrapped monospace stack tags, e.g. [NODE.JS] */
+.bracket-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  color: var(--color-accent);
+}
+.bracket-tag::before {
+  content: '[';
+  color: var(--color-ink-muted);
+}
+.bracket-tag::after {
+  content: ']';
+  color: var(--color-ink-muted);
 }

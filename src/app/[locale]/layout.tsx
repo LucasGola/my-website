@@ -54,7 +54,7 @@ export default async function LocaleLayout({
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className='min-h-full flex flex-col bg-white dark:bg-gray-900 transition-colors duration-200'>
+      <body className='min-h-full flex flex-col bg-canvas text-ink transition-colors duration-200'>
         <NextIntlClientProvider>
           <Providers>
             <Navbar />
